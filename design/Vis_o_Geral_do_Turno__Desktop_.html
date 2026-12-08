@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visão Geral do Turno (Desktop) — Hospital de Orange</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="31a342455bb5aecf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F3DC',
+        'on-success-container': '#0B3D1E',
+        'light-primary': '#923100',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84308',
+        'light-on-primary-container': '#FFE5DC',
+        'light-secondary': '#805600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDBE58',
+        'light-on-secondary-container': '#734D00',
+        'light-tertiary': '#004FA5',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0066D3',
+        'light-on-tertiary-container': '#E3EAFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#251914',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#ECD5CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EC',
+        'light-surface-container': '#FFE9E2',
+        'light-surface-container-high': '#FBE3DB',
+        'light-surface-container-highest': '#F5DED6',
+        'light-on-surface': '#251914',
+        'light-surface-variant': '#FDDBD0',
+        'light-on-surface-variant': '#584239',
+        'light-outline': '#8C7168',
+        'light-outline-variant': '#E0C0B5',
+        'light-inverse-surface': '#3B2D28',
+        'light-inverse-on-surface': '#FFEDE7',
+        'light-inverse-primary': '#FFB59A',
+        'dark-primary': '#FFB59A',
+        'dark-on-primary': '#5A1B00',
+        'dark-primary-container': '#B84308',
+        'dark-on-primary-container': '#FFE5DC',
+        'dark-secondary': '#FABB56',
+        'dark-on-secondary': '#442C00',
+        'dark-secondary-container': '#9D6A00',
+        'dark-on-secondary-container': '#FFFBFF',
+        'dark-tertiary': '#ACC7FF',
+        'dark-on-tertiary': '#002F67',
+        'dark-tertiary-container': '#0066D3',
+        'dark-on-tertiary-container': '#E3EAFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C110C',
+        'dark-on-background': '#F5DED6',
+        'dark-surface': '#1C110C',
+        'dark-surface-dim': '#1C110C',
+        'dark-surface-bright': '#453631',
+        'dark-surface-container-lowest': '#160C08',
+        'dark-surface-container-low': '#251914',
+        'dark-surface-container': '#291D18',
+        'dark-surface-container-high': '#342722',
+        'dark-surface-container-highest': '#40322C',
+        'dark-on-surface': '#F5DED6',
+        'dark-surface-variant': '#584239',
+        'dark-on-surface-variant': '#E0C0B5',
+        'dark-outline': '#A78A80',
+        'dark-outline-variant': '#584239',
+        'dark-inverse-surface': '#F5DED6',
+        'dark-inverse-on-surface': '#3B2D28',
+        'dark-inverse-primary': '#A73A00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface pb-16">
+
+    <!-- Cabeçalho Público (Modo Leitura sem Login) -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNiSQUUBzEFoKYBwYXE8Es_oemxEAKbLKV-afhg0JI3UD7MISSWWGcTToXT0SUU2XbILhSloo6NJtTCOsePfAqZmPYaqUJI7RJFJotCAIidU4u26WyCJN4C3_GP_af3tYMOUki5x7KYmcZ4wauqRJWPIom8Nyifg8sC4HptyXZyUqmGP4K78UQcT_8ufxPwj_hyQJc6WCiDWgs283Tz3wMK_G16AusgBz4MASFSSNdtT-xlMo6knAJbpaU" alt="Brasão Hospital de Orange" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="8a02ba597ea1d5ff===../../uploads/captura-de-tela-2026-12-07-223548-924a51.png">
+          <div class="flex flex-col">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">Visão Geral do Turno</h1>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Hospital de Orange · Consulta Pública da Escala</p>
+          </div>
+        </div>
+
+        <span data-component-id="chip-readonly" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-high text-light-on-surface">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">visibility</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Modo Leitura</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Grade dos 4 Turnos -->
+      <section aria-label="Resumo dos 4 turnos" class="grid grid-cols-4 items-stretch gap-gutter-md" id="shift-cards-grid"></section>
+
+      <!-- Quadro das 5 Equipes no Turno Selecionado -->
+      <section aria-label="Equipes no turno" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 id="selected-shift-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Equipes — Manhã</h2>
+            <p id="selected-shift-hours" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">07:00 – 13:00</p>
+          </div>
+          <span id="selected-shift-count" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">8 ativos</span>
+        </div>
+
+        <div id="teams-breakdown" class="grid grid-cols-5 items-stretch gap-gutter-md"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const SHIFTS = [
+      { name: 'Manhã', hours: '07:00 – 13:00' },
+      { name: 'Tarde', hours: '13:00 – 19:00' },
+      { name: 'Noite 1', hours: '19:00 – 01:00' },
+      { name: 'Noite 2', hours: '01:00 – 07:00' }
+    ];
+    const TEAMS = ['OTM', 'S.O.S', 'SAMU', 'FAM', 'FAROL'];
+
+    const staffData = [
+      { id: 1, name: 'Dra. Camila Ferreira', shift: 'Manhã', team: 'SAMU', isLeader: true },
+      { id: 2, name: 'Rafael Oliveira', shift: 'Manhã', team: 'OTM', isLeader: true },
+      { id: 3, name: 'Juliana Mendes', shift: 'Manhã', team: 'S.O.S', isLeader: true },
+      { id: 4, name: 'Dr. Bruno Almeida', shift: 'Manhã', team: 'SAMU', isLeader: false },
+      { id: 5, name: 'Patrícia Nogueira', shift: 'Manhã', team: 'FAM', isLeader: true },
+      { id: 6, name: 'Lucas Vasconcelos', shift: 'Manhã', team: 'FAROL', isLeader: true },
+      { id: 7, name: 'Beatriz Cardoso', shift: 'Manhã', team: 'OTM', isLeader: false },
+      { id: 8, name: 'Thiago Ribeiro', shift: 'Manhã', team: 'S.O.S', isLeader: false },
+      { id: 9, name: 'Dr. Eduardo Santana', shift: 'Tarde', team: 'OTM', isLeader: true },
+      { id: 10, name: 'Larissa Teixeira', shift: 'Tarde', team: 'SAMU', isLeader: true },
+      { id: 11, name: 'Marcos Vinícius', shift: 'Tarde', team: 'S.O.S', isLeader: true },
+      { id: 12, name: 'Fernanda Rocha', shift: 'Tarde', team: 'FAM', isLeader: true },
+      { id: 13, name: 'Gabriel Pires', shift: 'Tarde', team: 'FAROL', isLeader: true },
+      { id: 14, name: 'Renata Campos', shift: 'Tarde', team: 'FAM', isLeader: false },
+      { id: 15, name: 'André Luiz Moraes', shift: 'Tarde', team: 'SAMU', isLeader: false },
+      { id: 16, name: 'Dra. Helena Duarte', shift: 'Noite 1', team: 'OTM', isLeader: true },
+      { id: 17, name: 'Felipe Azevedo', shift: 'Noite 1', team: 'SAMU', isLeader: true },
+      { id: 18, name: 'Vanessa Lima', shift: 'Noite 1', team: 'S.O.S', isLeader: true },
+      { id: 19, name: 'Gustavo Henrique', shift: 'Noite 1', team: 'FAROL', isLeader: true },
+      { id: 20, name: 'Aline Martins', shift: 'Noite 1', team: 'FAM', isLeader: true },
+      { id: 21, name: 'Rodrigo Barros', shift: 'Noite 1', team: 'S.O.S', isLeader: false },
+      { id: 22, name: 'Carla Peixoto', shift: 'Noite 1', team: 'OTM', isLeader: false },
+      { id: 23, name: 'Dr. Marcelo Bastos', shift: 'Noite 2', team: 'SAMU', isLeader: true },
+      { id: 24, name: 'Tatiane Moreira', shift: 'Noite 2', team: 'OTM', isLeader: true },
+      { id: 25, name: 'Diego Nascimento', shift: 'Noite 2', team: 'S.O.S', isLeader: true },
+      { id: 26, name: 'Priscila Farias', shift: 'Noite 2', team: 'FAM', isLeader: true },
+      { id: 27, name: 'Igor Cavalcanti', shift: 'Noite 2', team: 'FAROL', isLeader: true },
+      { id: 28, name: 'Simone Guimarães', shift: 'Noite 2', team: 'SAMU', isLeader: false }
+    ];
+
+    let activeShift = 'Manhã';
+
+    function selectShift(s) {
+      activeShift = s;
+      renderOverview();
+    }
+
+    function renderOverview() {
+      document.getElementById('shift-cards-grid').innerHTML = SHIFTS.map(s => {
+        const count = staffData.filter(p => p.shift === s.name).length;
+        const active = activeShift === s.name;
+        return `
+          <button
+            data-component-id="${active ? 'card-interactive-selected' : 'card-interactive-2'}"
+            data-component-type="card"
+            data-component-variant="interactive"
+            type="button"
+            onclick="selectShift('${s.name}')"
+            class="${active
+              ? 'h-full bg-light-primary text-light-on-primary border border-light-primary rounded-lg p-gutter-lg text-left flex flex-col gap-gutter-xs'
+              : 'h-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low rounded-lg p-gutter-lg text-left flex flex-col gap-gutter-xs'}"
+          >
+            <div class="w-full flex items-center justify-between">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg">${s.name}</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">${count} ativos</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md ${active ? 'text-light-on-primary-container' : 'text-light-on-surface-variant'}">${s.hours}</span>
+          </button>
+        `;
+      }).join('');
+
+      const shiftObj = SHIFTS.find(s => s.name === activeShift);
+      const shiftMembers = staffData.filter(p => p.shift === activeShift);
+      document.getElementById('selected-shift-heading').textContent = 'Equipes — ' + activeShift;
+      document.getElementById('selected-shift-hours').textContent = shiftObj ? shiftObj.hours : '';
+      document.getElementById('selected-shift-count').textContent = shiftMembers.length + ' ativos';
+
+      document.getElementById('teams-breakdown').innerHTML = TEAMS.map(team => {
+        const members = shiftMembers.filter(p => p.team === team);
+        const leader = members.find(m => m.isLeader) || members[0];
+        const rows = members.length
+          ? members.map(m => `
+              <li class="py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                ${leader && leader.id === m.id ? `<span data-design-text-token="label-md" class="self-start font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">Líder</span>` : ''}
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${m.name}</span>
+              </li>
+            `).join('')
+          : `<li class="py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-low"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Sem registros</span></li>`;
+
+        return `
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md"
+          >
+            <header class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container">${team}</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface-variant">${members.length}</span>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Líder: ${leader ? leader.name : 'Sem líder'}</span>
+            </header>
+            <ul class="flex flex-col gap-gutter-xs">${rows}</ul>
+          </article>
+        `;
+      }).join('');
+    }
+
+    renderOverview();
+  </script>
+
+
+</body></html>
